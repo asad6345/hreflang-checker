@@ -1,0 +1,2 @@
+https://example.com/en/
+https://example.com/de/
